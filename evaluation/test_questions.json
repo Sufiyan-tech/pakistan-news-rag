@@ -1,0 +1,31 @@
+[
+    {
+        "id": "HR-01",
+        "question": "What commitments did Prime Minister Shehbaz make regarding Pakistan's international human rights obligations?",
+        "expected_source_title_keywords": [
+            "human rights obligations"
+        ],
+        "evaluation_type": "retrieval"
+    },
+    {
+        "id": "POL-01",
+        "question": "What is happening between the government and opposition regarding political talks?",
+        "expected_source_title_keywords": [
+            "opposition",
+            "talks"
+        ],
+        "evaluation_type": "retrieval"
+    },
+    {
+        "id": "ECON-01",
+        "question": "What is happening with Pakistan's economy?",
+        "expected_source_title_keywords": null,
+        "evaluation_type": "manual"
+    },
+    {
+        "id": "UNANS-01",
+        "question": "What is the exact date and time of Pakistan's next lunar mission launch?",
+        "expected_source_title_keywords": null,
+        "evaluation_type": "manual"
+    }
+]

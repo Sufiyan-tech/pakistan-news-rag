@@ -1,0 +1,12 @@
+
+feedparser
+requests
+beautifulsoup4
+python-dotenv
+tzdata
+langchain-text-splitters
+chromadb
+langchain-huggingface 
+sentence-transformers
+langchain-ollama
+streamlit
